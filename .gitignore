@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# 构建产物
+CleanShot X.app/
+*.app/
+*.xcuserstate
+xcuserdata/
